@@ -10,7 +10,7 @@
 #SBATCH --output=vasp_job.%J.out
 
 module purge
-module load compiler/intel/20 openmpi/4.1 vasp/6.5
+module load compiler/nvhpc/24.5 openmpi/4.1 vasp-acc/6.6
 
 export MKL_THREADING_LAYER=INTEL OMP_NUM_THREADS=$SLURM_TASKS_PER_NODE
 # VASP-ACC is limited to 1 MPI rank per GPU
